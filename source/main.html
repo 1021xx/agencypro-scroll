@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101114">
+<title>AgencyPRO — 보험대리점의 하루를 더 가볍게</title>
+<meta name="description" content="보험사별 자료 수집부터 계약과 실적 관리, 수수료 산출, 모바일 전자서명까지. 에이전시프로와 함께하는 하루를 만나보세요.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath fill='%23f42a2a' d='M0 16L11 4h15L15 16zM8 28l10-11h14L23 28z'/%3E%3C/svg%3E">
+<!--THEME-->
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs>
+<symbol id="diagonal" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
+<symbol id="down" viewBox="0 0 28 44"><path d="M14 2v39m-12-14 12 14 12-14"/></symbol>
+<symbol id="repeat" viewBox="0 0 24 24"><path d="M4 9a8.6 8.6 0 1 1-.2 6M4 3v6h6"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="forward" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+</defs></svg>
+<div id="length" aria-hidden="true"></div>
+<main aria-label="에이전시프로의 하루">
+<div id="stage">
+ <div id="light" class="full"></div>
+ <div id="am" class="full"><img alt="" src="@morning" draggable="false" fetchpriority="high"><div class="tint full"></div></div>
+ <div id="stripe" class="full"><img alt="" src="@city" draggable="false"><div class="full"></div></div>
+ <div id="under"></div>
+ <div id="form" aria-hidden="true">
+  <div id="spine"></div><div id="metal"></div><div id="rim"></div><div id="glass"></div>
+  <div id="display"><div id="chart"><canvas width="2150" height="328"></canvas></div>
+   <div class="lines"><div>계약 자료<span>수집 완료</span></div><div>수금 자료<span>수집 완료</span></div><div>수수료 자료<span>수집 완료</span></div></div>
+  </div>
+  <div id="stock"><div class="material"></div></div>
+  <div id="sheet"><img alt="보험사별 수집 현황" data-media="garpa" draggable="false" hidden><!--RPA--></div>
+  <div id="shine"></div>
+ </div>
+ <section id="intro" class="copy pale">
+  <div class="kicker">08:59</div>
+  <h1>당신보다 먼저<br>하루를 시작합니다.</h1>
+ </section>
+ <button id="begin" class="pale"><svg><use href="#down"/></svg>아래로 스크롤</button>
+ <section id="arrival" class="copy">
+  <div class="kicker">09:00<b>GARPA</b></div>
+  <h2>보험사별 자료를<br>한곳에.</h2>
+  <p>계약·수금·수수료 자료를 정해진 시간에<br>모아 같은 형식으로 정리합니다.</p>
+  <a class="more" href="https://www.agencypro.co.kr/detail/page3.html" target="_blank" rel="noopener">GARPA 자세히 보기<svg><use href="#diagonal"/></svg></a>
+ </section>
+ <section id="collect" class="copy pale">
+  <div class="kicker">09:00<b>GARPA</b></div>
+  <h2>정해진 시간에<br>자동으로 모아요</h2>
+ </section>
+ <div id="sea" class="full"><img src="@sea" draggable="false" alt=""><div class="mist full"></div></div>
+ <section id="one" class="copy">
+  <div class="kicker">10:30<b>GAIA</b></div>
+  <h2>한 건의 계약부터<br>회사 전체의 실적까지.</h2>
+ </section>
+ <div id="callout" aria-hidden="true"><svg viewBox="0 0 90 290" preserveAspectRatio="none"><path d="M1 289V81L81 1" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg><b>계약 024</b></div>
+ <div id="sliver" aria-hidden="true"><i></i></div>
+ <div id="daylight" class="full"></div>
+ <section id="sales" class="copy">
+  <div class="kicker">10:30<b>GAIA</b></div>
+  <h2>이번 달 신계약</h2>
+  <div class="big"><span id="sum">412</span> <small>건</small></div>
+  <p>설계사 한 명의 계약이 팀과 지점을 거쳐<br>전체 실적에 어떻게 반영됐는지 살펴보세요.</p>
+  <a class="more" href="https://www.agencypro.co.kr/detail/page1.html" target="_blank" rel="noopener">GAIA 자세히 보기<svg><use href="#diagonal"/></svg></a>
+ </section>
+ <div id="matrix" class="details">
+  <div id="figures">
+   <div class="caption"><b>조직별 실적</b><span>A생명　/　계약 024</span></div>
+   <div id="markArea"></div>
+   <div class="keys">
+    <div><span>김하늘 설계사</span><strong>7</strong> 건</div>
+    <div><span>영업1팀</span><strong>24</strong> 건</div>
+    <div><span>강남지점</span><strong>86</strong> 건</div>
+    <div><span>전사</span><strong>412</strong> 건</div>
+   </div>
+   <div class="example">설명용 예시 데이터</div>
+  </div>
+ </div>
+ <!--CRYSTAL-->
+ <!--GAIA-->
+ <section id="gaiaUpload" aria-label="GAIA 제품 화면"><div class="slot" data-media="gaia"></div></section>
+ <canvas id="tiles" aria-hidden="true"></canvas>
+ <div id="afternoonStart" class="full">
+ <div id="night" class="full"></div>
+ <div id="plates"><img class="plateSource" src="@plates" draggable="false" alt=""></div>
+ <section id="rules" class="copy pale">
+  <div class="kicker">14:00<b>ezCMS</b></div>
+  <h2>수수료는 어떻게<br>계산됐을까요?</h2>
+  <p>계약별 지급 기준과 지급률부터<br>예외 규정까지 확인하세요.</p>
+  <a class="more" href="https://www.agencypro.co.kr/detail/page2.html" target="_blank" rel="noopener">ezCMS 자세히 보기<svg><use href="#diagonal"/></svg></a>
+ </section>
+ </div>
+ <div id="wine" class="full"></div>
+ <div id="laser"></div>
+ <section id="payment" class="copy pale">
+  <div class="kicker">14:00<b>ezCMS</b></div>
+  <h2>계약 024의 예상 수수료</h2>
+  <div class="big"><span id="money">96,000</span> <small>원</small></div>
+  <p>설계사에게 적용한 기준과 지급률을<br>계약별로 확인할 수 있습니다.</p>
+ </section>
+ <div id="account" class="pale details">
+  <div id="ledger">
+   <div class="caption"><b>산출 내역</b><span>A생명　/　계약 024</span></div>
+   <div class="row"><span>지급 기준액</span><strong>120,000원</strong></div>
+   <div class="row"><span>적용 지급률</span><strong>80%</strong></div>
+   <div class="row result"><span>예상 수수료</span><strong>96,000원</strong></div>
+   <div class="example">설명용 예시 금액이며 기타 지급과 공제는 반영하지 않았습니다.</div>
+  </div>
+  <div class="slot" data-media="ezcms"></div>
+ </div>
+ <div id="field" class="full">
+  <div id="scenePhone"><img src="@phone" draggable="false" alt="휴대폰 전자서명">
+   <div id="panelPhone"><div class="slot" data-media="ezpaper"></div><div id="gleam"></div></div>
+   <i id="touch"></i>
+  </div>
+  <div class="tint full"></div>
+ </div>
+ <section id="sign" class="copy pale">
+  <div class="kicker">16:00<b>ezPAPER</b></div>
+  <h2>사무실 밖에서도<br>서명하고 바로 제출.</h2>
+  <p>설계사는 휴대폰으로 위촉 서류를 보내고<br>본사 담당자는 PC에서 검토합니다.</p>
+  <a class="more" href="https://www.agencypro.co.kr/detail/page4.html" target="_blank" rel="noopener">ezPAPER 자세히 보기<svg><use href="#diagonal"/></svg></a>
+ </section>
+ <!--PAPER-->
+ <div id="pm" class="full"><img src="@evening" alt="" draggable="false"><canvas id="pmStars" aria-hidden="true"></canvas><div class="tint full"></div></div>
+ <div id="dawn" class="full"></div>
+ <section id="close" class="copy pale">
+  <div class="kicker">18:00</div>
+  <h2>내일 아침에도,<br>한발 먼저.</h2>
+ </section>
+ <div id="final" class="full"><img src="@brand" draggable="false" alt="AgencyPRO"><div class="full"></div></div>
+ <canvas id="dust" aria-hidden="true"></canvas>
+ <section id="last" class="pale"><h2>보험대리점의 하루를 더 가볍게.</h2>
+  <a href="https://agencypro.co.kr/detail/inquiry.html" target="_blank" rel="noopener">도입 문의<svg><use href="#diagonal"/></svg></a>
+  <button id="again" data-go="0"><svg><use href="#repeat"/></svg>다시 보기</button>
+ </section>
+</div>
+<!--BOOK-->
+</main>
+<!--FOOT-->
+<header id="mast">
+ <button data-go="0" class="mark" aria-label="에이전시프로 처음으로">LOGOMARK</button>
+ <nav id="nav" aria-label="메인 메뉴">
+  <a href="https://www.agencypro.co.kr/detail/intro.html" target="_blank" rel="noopener">회사소개</a>
+  <button data-pop="solutions" aria-expanded="false" aria-controls="solutions">솔루션</button>
+  <button data-pop="contact" aria-expanded="false" aria-controls="contact">고객지원</button>
+ </nav>
+ <a class="inquiry" href="https://agencypro.co.kr/detail/inquiry.html" target="_blank" rel="noopener">도입 문의<svg><use href="#diagonal"/></svg></a>
+ <button id="burger" aria-label="메뉴 열기" aria-controls="solutions" aria-expanded="false" data-pop="solutions"><i></i></button>
+ <div class="pop" id="solutions" hidden>
+   <a class="mob" href="https://www.agencypro.co.kr/detail/intro.html" target="_blank" rel="noopener">회사소개</a>
+   <button data-go="1">GARPA<span>자료 수집 자동화</span></button>
+   <button data-go="5">GAIA<span>3D 계약·실적 관리</span></button>
+   <button data-go="8">ezCMS<span>수수료 관리</span></button>
+   <button data-go="10">ezPAPER<span>모바일 전자서명</span></button>
+   <button data-go="4">한눈에 보기<span>업무별 솔루션</span></button>
+   <button data-go="2">GARPA 수집 현황<span>시연 보기</span></button>
+   <button data-go="7">GAIA 실적판<span>시연 보기</span></button>
+   <button data-go="11">ezPAPER 서류 전달<span>시연 보기</span></button>
+   <a class="mob" href="tel:025821570">고객지원<span>02-582-1570</span></a>
+   <button class="editorLaunch">제품 화면 교체<span>Alt + E</span></button>
+ </div>
+ <div class="pop" id="contact" hidden>
+  <b>고객지원</b><a href="tel:025821570">02-582-1570</a><a href="mailto:agencypro@agencypro.co.kr">agencypro@agencypro.co.kr</a>
+  <a href="https://www.agencypro.co.kr/" target="_blank" rel="noopener">공식 홈페이지<svg><use href="#diagonal"/></svg></a>
+ </div>
+</header>
+<div id="curtain" hidden aria-hidden="true"></div>
+<dialog id="editor" aria-labelledby="editorTitle">
+ <button id="dismiss" aria-label="닫기"><svg><use href="#cross"/></svg></button>
+ <h2 id="editorTitle">제품 화면 교체</h2>
+ <p>제품별로 공개 가능한 화면을 선택하세요. 파일은 이 브라우저에서만 처리합니다.</p>
+ <div id="slots"></div>
+ <p class="fine">PNG · JPG · WebP　/　실제 고객 정보는 가려 주세요.<br>기본 화면으로 되돌리려면 해당 이미지의 ×를 누르세요.</p>
+ <div id="feedback" role="status"></div>
+ <div class="ed-actions"><button id="exitEdit">닫기</button><button id="saveAs">새 HTML로 저장</button></div>
+</dialog>
+<script type="application/json" id="installed">{}</script>
+<!--CODE-->
+</body>
+</html>

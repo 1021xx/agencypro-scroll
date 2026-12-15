@@ -1,0 +1,10 @@
+.vercel/
+dist/
+node_modules/
+.env
+.env.*
+*.log
+*.zip
+AgencyPRO-Scroll-Custom*.html
+Thumbs.db
+.DS_Store

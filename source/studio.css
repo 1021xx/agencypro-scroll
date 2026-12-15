@@ -1,0 +1,11 @@
+#paperDesk{z-index:1}
+.gb-ranks{opacity:var(--gb-labels,1)}
+#gaiaUpload{position:absolute;inset:0;display:grid;place-items:center;padding:clamp(60px,7.8dvh,96px) 0 0;background:linear-gradient(160deg,#fff,#edf1f5)}
+#gaiaUpload .slot{height:min(78dvh,54vw);width:min(86.4vw,124.8dvh);border-radius:clamp(12px,1vw,20px);border:1px solid #dfe3e9;box-shadow:0 22px 70px -20px #19345528}
+#mast .pop{max-height:calc(100dvh - 108px - env(safe-area-inset-top));overflow:auto;overscroll-behavior:contain}
+#mast .pop[hidden]{display:none}
+#mast .pop button:nth-of-type(6){border-top:1px solid #e8ebf1;border-radius:0;padding-top:16px}
+#mast #solutions button{white-space:nowrap}
+#mast #solutions{min-width:min(290px,92vw)}
+@media(max-aspect-ratio:11/10){#gaiaUpload .slot{width:94vw;height:58.75vw}}
+

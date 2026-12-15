@@ -1,0 +1,8 @@
+#plates{isolation:isolate}
+#plates>.plateSource{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+#plates>.plateMesh{position:absolute;left:0;top:0;width:65%;height:100%;pointer-events:none}
+#plates>.plateFloor{position:absolute;inset:0;pointer-events:none;background:
+ radial-gradient(ellipse 25% 9% at 31% 81%,#020101 30%,transparent 95%),
+ radial-gradient(ellipse 18% 8% at 26% 92%,#8c292376 0%,transparent 85%),
+ radial-gradient(ellipse 40% 24% at 20% 80%,#322d2f 2%,#181719 54%,transparent 99%)}
+#plates>.plateRay{position:absolute;left:12.63%;width:38.57%;top:49.77%;height:.45%;background:linear-gradient(90deg,#c1040d00,#ce0916 13%,#fe191e 35%,#fff7dc 54%,#ff3e35 59%,#cb0516 90%,#fb111600);pointer-events:none;box-shadow:0 0 18px #e40c24aa;opacity:0}

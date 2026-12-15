@@ -1,0 +1,41 @@
+#form #spine{inset:50px auto auto 0}
+#form #shine{inset:-39px}
+#form #metal{inset:-53px -49px -53px -51px}
+#form #glass{inset:-40px}
+#form #rim{inset:-47px -44px -48px -45px}
+#form #stock{right:auto;bottom:auto}
+#form .lines div{line-height:1.1}
+.copy .more{display:flex;width:fit-content}
+.copy.inactive{visibility:hidden}
+#stage .copy a{position:relative}
+#ledger .row{border-bottom-width:1px}
+#ledger .row:nth-child(3){border-bottom:0}
+#stage .copy .more:hover{color:#ef2929}
+#stage #rules .more:hover,#stage #sign .more:hover{color:#fff}
+#form,#form *{pointer-events:none}
+#stage .copy{line-height:1.14}
+#stage #form{isolation:isolate}
+#sea img{mask-image:linear-gradient(transparent 0,#000 7%,#000 92%,transparent 100%)}
+#stage #plates{mask-image:linear-gradient(transparent,#000 6%,#000 88%,transparent)}
+#pmStars{position:absolute;left:0;top:0;transform-origin:0 0;width:832px;height:466px;border-radius:10px;background:radial-gradient(ellipse at 50% 53%,#07101b,#05070b 68%,#07080a)}
+/* Keep the original metallic lettering. The three lower strokes meet the
+   illuminated floor in the 1774 x 887 artwork, so mask their tips separately. */
+#final img{
+ mask-size:100% 100%;
+ mask-repeat:no-repeat;
+ mask-image:
+  radial-gradient(ellipse 17% 12% at 29% 36.6%,#000 83%,transparent),
+  radial-gradient(ellipse 16% 12% at 45% 36.5%,#000 84%,transparent),
+  radial-gradient(ellipse 17% 12.5% at 68% 38%,#000 82%,transparent),
+  radial-gradient(ellipse 5% 6% at 30.5% 46%,#000 68%,transparent),
+  radial-gradient(ellipse 4% 6% at 51% 45%,#000 65%,transparent),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1774 887' preserveAspectRatio='none'%3E%3Cpath d='M995 380H1137Q1118 414 1035 414L1031 402L999 474Q998 481 1022 481L1018 491H928L931 481Q952 481 955 473ZM1156 383H1236L1208 400L1232 475Q1234 481 1248 481L1245 491H1187ZM1360 380H1415Q1391 447 1326 483Q1302 497 1257 494L1259 481C1298 490 1336 448 1360 380Z'/%3E%3C/svg%3E")
+}
+#stage .replaced .kicker{margin-bottom:calc(56 * var(--u))}
+@media (max-aspect-ratio:11/10){
+ #stage #plates{mask-image:linear-gradient(transparent,#000 8%,#000 82%,transparent)}
+ #am img,#pm img,#scenePhone{mask-image:linear-gradient(#000 75%,transparent)}
+ #am .tint{background:linear-gradient(180deg,#080c1893,transparent 25%,transparent 35%,#070910ae 61%,#06070af7 95%)}
+ #sea img{mask-image:linear-gradient(transparent 0,#000 19%,#000 84%,transparent 100%)}
+ #stage .replaced .kicker{margin-bottom:2.6dvh}
+}

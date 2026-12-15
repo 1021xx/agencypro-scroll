@@ -1,0 +1,42 @@
+/* Full-resolution instrument panel inside the GARPA monitor. */
+#rpaUI{position:absolute;inset:0;width:1740px;height:870px;background:linear-gradient(153deg,#f6f8fc,#edf2fa);color:#15243b;font:570 32px/1.22 AP,Pretendard,"Malgun Gothic",sans-serif;letter-spacing:-.034em;font-variant-numeric:tabular-nums;overflow:hidden}
+#rpaUI .rpaNav{display:flex;align-items:center;gap:75px;height:111px;padding:0 66px 0 58px;background:#fff;border-bottom:2px solid #e5eaf3;color:#6b788e;font-size:32px;font-weight:595}
+#rpaUI .rpaNav img{width:241px;height:75px;margin-right:50px;object-fit:contain}
+#rpaUI .rpaNav b{position:relative;color:#155cca;font-weight:720}
+#rpaUI .rpaNav b:after{content:"";position:absolute;bottom:-36px;height:6px;left:-7px;right:-7px;background:#246cec;border-radius:5px 5px 0 0}
+#rpaUI .rpaTime{display:flex;align-items:center;gap:13px;margin-left:auto;font-size:28px;font-weight:560;color:#52617a}
+#rpaUI .rpaTime svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+#rpaUI .rpaDesk{display:grid;grid-template-columns:536px auto;gap:32px;padding:39px 45px 42px}
+#rpaUI .rpaDesk>div{height:678px;border:2px solid #e2e8f2;background:#fff;box-shadow:0 10px 22px #19344f06;border-radius:36px;overflow:hidden}
+#rpaUI .rpaTitle{height:118px;display:flex;align-items:center;justify-content:space-between;padding:0 45px;font-size:41px;letter-spacing:-.046em;font-weight:715}
+#rpaUI .rpaTitle small{font-size:27px;color:#78869a;letter-spacing:-.035em;font-weight:520}
+#rpaUI .rpaGauge{margin:0 auto;position:relative;width:360px;height:360px}
+#rpaUI .rpaGauge svg{display:block;width:100%;height:100%;transform:rotate(-90deg)}
+#rpaUI .rpaGauge>div{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column}
+#rpaUI .rpaGauge span{font-weight:705;color:#2265d5;font-size:32px}
+#rpaUI .rpaGauge strong{display:block;font-size:110px;letter-spacing:-.052em;line-height:1.12;font-weight:720;margin:1px 0 9px}
+#rpaUI .rpaGauge small{font-weight:535;color:#748198;font-size:28px}
+#rpaUI .rpaCounts{display:grid;grid-template-columns:1fr 1fr;margin:32px 46px 0;padding-top:25px;gap:19px 66px;border-top:2px solid #ecf0f5;font-size:31px;color:#56647a}
+#rpaUI .rpaCounts div{display:flex;align-items:center;gap:15px}
+#rpaUI .rpaCounts div:before{content:"";display:block;width:15px;height:15px;border-radius:50%;background:#9cacca}
+#rpaUI .rpaCounts div:nth-child(2):before{background:#efac4b}
+#rpaUI .rpaCounts div:nth-child(3):before{background:#3481f3}
+#rpaUI .rpaCounts div:last-child:before{background:#f27c7f}
+#rpaUI .rpaCounts b{color:#1c2e4b;font-size:34px;font-weight:665;margin-left:auto}
+#rpaUI .rpaRow{display:grid;grid-template-columns:32% 24% 24% 20%;align-items:center;height:91px;padding:0 37px 0 47px;color:#475873;font-size:32px}
+#rpaUI .rpaRow>*:nth-child(n+3){justify-self:center}
+#rpaUI .rpaHead{height:72px;color:#69768b;font-size:28px;background:#f7f9fc;font-weight:590}
+#rpaUI .rpaLog .rpaRow+.rpaRow{border-top:2px solid #edf1f7}
+#rpaUI .rpaRow b{display:flex;align-items:center;gap:20px;color:#1f3046;font-weight:660}
+#rpaUI .rpaRow b i{font-size:27px;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:#e4edff;color:#3968c6;font-style:normal;font-weight:735}
+#rpaUI .rpaRow:nth-child(2) b i{color:#865ac8;background:#f1eaff}
+#rpaUI .rpaRow:nth-child(3) b i{color:#078d92;background:#ddf6f7}
+#rpaUI .rpaRow:nth-child(4) b i{color:#bd7018;background:#fff2d8}
+#rpaUI .rpaRow:nth-child(5) b i{color:#d15c69;background:#ffebed}
+#rpaUI .rpaStatus{display:inline-flex;align-items:center;justify-content:center;gap:11px;border-radius:24px;font-size:27px;width:140px;height:52px;font-weight:680;letter-spacing:-.02em;background:#f1f4f8;color:#667690}
+#rpaUI .rpaStatus:before{content:"";border-radius:50%;width:12px;height:12px;background:currentColor}
+#rpaUI .rpaStatus.ready{background:#e0f7f0;color:#008461}
+#rpaUI .rpaStatus.ready:before{width:18px;height:9px;transform:translateY(-3px) rotate(-45deg);border:solid currentColor;border-width:0 0 4px 4px;border-radius:2px;background:none}
+#rpaUI .rpaStatus.run{background:#e8f1ff;color:#2268d5}
+#rpaUI .rpaStatus.run:before{width:17px;height:17px;background:none;border:4px solid currentColor;border-right-color:transparent;animation:rpaTurn 1s linear infinite}
+@keyframes rpaTurn{to{transform:rotate(1turn)}}

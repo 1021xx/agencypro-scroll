@@ -1,0 +1,17 @@
+#form{height:870px;width:1740px;transform-origin:0 0;will-change:transform}
+#spine{position:absolute;left:0;top:-30px;width:161px;height:calc(100% + 61px);transform-origin:left center;border-radius:125px 0 0 125px / 126px 0 0 126px;background:linear-gradient(145deg,#636365 0%,#f7f6f5 12%,#737175 14%,#b9b8bc 26%,#777577 50%,#a3807e 75%,#cbc7c9 92%,#5c5351);box-shadow:inset 2px 0 3px #fff8}
+#metal{inset:-53px -49px -53px -51px;border-radius:97px;background:linear-gradient(108deg,#434343 1%,#f5f4f2 6%,#cecbc9 12%,#fcfaf5 17%,#797a7d 42%,#efecea 68%,#c9c6c4 80%,#606168 98%);box-shadow:inset 1px 2px 0 #fff,inset 3px 4px 5px #ffffffd1,inset -3px -4px 5px #4b4b4c9c,0 1px 3px #0007}
+#rim{inset:-47px -44px -48px -45px;border-radius:92px;background:linear-gradient(95deg,#6f6e6b,#ecebe9 4%,#fcfaf9 13%,#8b8c8d 40%,#dfdbd7 84%,#888589);box-shadow:inset 2px 0 5px #3338}
+#glass{inset:-40px;border-radius:86px;background:linear-gradient(60deg,#111214,#070807 30%,#202022 62%,#444446 68%,#161619 79%,#252325 91%,#0a0909);box-shadow:0 -1px 2px #f9faf9,0 0 3px #000,inset 1px 2px 4px #000}
+#display,#mirror{overflow:hidden;border-radius:60px;isolation:isolate}
+#display{background:radial-gradient(ellipse at 29% 45%,#fafafd 0,#f4f4f7 46%,#ededf1 82%,#e2e2e6)}
+#chart{position:absolute;left:0;top:284px;width:100%;height:262px}
+#chart canvas{width:100%;height:100%}
+.lines{position:absolute;left:102px;right:100px;top:585px;color:#313945;font-weight:530;font-size:31px;letter-spacing:-.035em}
+.lines div{display:flex;justify-content:space-between;align-items:center;border-top:1.8px solid #d1d4dc;height:82px}
+.lines span{display:flex;align-items:center;gap:14px;font-size:28px;font-weight:580}
+.lines span:before{content:"";border-radius:50%;width:14px;height:14px;background:#ef181b;box-shadow:0 0 0 7px #ef181b0a}
+#stock{width:1774px;height:887px;transform-origin:0 0;will-change:transform}
+.material{width:100%;height:100%;background:no-repeat 0 0 /100% 100% url('@monitor');clip-path:path("M606 887 L606 202 Q606 167 630 141 L682 87 Q711 56 769 68 L1775 282 L1775 887 Z");mask-image:linear-gradient(90deg,black 0 84%,transparent 99.9%),linear-gradient(black 0 88%,transparent 100%),linear-gradient(black 0 51%,transparent 59%),linear-gradient(90deg,black 0 40%,transparent 44%);mask-composite:intersect,intersect,add}
+#spine{top:50px;height:calc(100% - 28px);border-top-left-radius:64px 94px}
+.material{mask-image:linear-gradient(90deg,black 0 85%,transparent 99.9%),linear-gradient(black 0 86%,transparent 100%),linear-gradient(90deg,black 0 39.65%,transparent 40.33%),linear-gradient(black 0 39%,transparent 44%),linear-gradient(90deg,black 0 68%,transparent 77%),linear-gradient(black 0 52%,transparent 57%);mask-composite:intersect,intersect,add,add,intersect,add}

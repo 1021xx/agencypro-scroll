@@ -1,0 +1,34 @@
+<div id="rpaUI" aria-hidden="true">
+ <div class="rpaNav">
+  <img src="@rpaLogo" alt="GARPA" draggable="false">
+  <b>자료 수집</b><span>작업 일정</span><span>수행 이력</span>
+  <div class="rpaTime">
+   <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><path d="M16 8v8l5 3"/></svg>
+   오전 09:00 기준
+  </div>
+ </div>
+ <div class="rpaDesk">
+  <div class="rpaDash">
+   <div class="rpaTitle">오늘의 수집 현황</div>
+   <div class="rpaGauge">
+    <svg viewBox="0 0 360 360" fill="none">
+     <defs><linearGradient id="rpaInk" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#48d2dd"/><stop offset=".47" stop-color="#3195fa"/><stop offset="1" stop-color="#3458da"/></linearGradient></defs>
+     <circle cx="180" cy="180" r="157" stroke="#e8eff8" stroke-width="25"/>
+     <circle class="rpaArc" cx="180" cy="180" r="157" stroke="url(#rpaInk)" stroke-width="25" pathLength="100" stroke-dasharray="100 100" stroke-linecap="round"/>
+    </svg>
+    <div><span>성공</span><strong>48</strong><small>전체 48건</small></div>
+   </div>
+   <div class="rpaCounts">
+    <div>준비<b>0</b></div>
+    <div>대기<b>0</b></div>
+    <div>실행<b>0</b></div>
+    <div>실패<b>0</b></div>
+   </div>
+  </div>
+  <div class="rpaTable">
+   <div class="rpaTitle">보험사별 수집 내역<small>최근 작업 5건</small></div>
+   <div class="rpaRow rpaHead"><span>보험사</span><span>수집 항목</span><span>예약 시각</span><span>상태</span></div>
+   <div class="rpaLog"></div>
+  </div>
+ </div>
+</div>

@@ -1,0 +1,60 @@
+<section id="paperDesk" aria-labelledby="epTitle" aria-description="설계사가 휴대폰에서 위촉계약서에 전자서명한 뒤 제출하면 본사 인사담당자가 GAIA에서 접수된 서류를 검토하고 승인합니다.">
+ <svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+  <defs>
+   <symbol id="epCheck" viewBox="0 0 20 20"><path d="M4 10l4 4 8-9" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+   <symbol id="epSign" viewBox="0 0 168 54"><path d="M7 38C31 14 67 -9 55 13C45 30 8 57 21 44C39 27 68 8 76 15C82 22 48 60 64 43C73 34 99 7 102 19C105 29 83 48 102 35C130 14 112 36 126 31Q147 19 159 19M56 48Q88 35 150 35" pathLength="1" fill="none" stroke="currentColor" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+ </svg>
+ <div class="epScene">
+  <h2 id="epTitle">서명한 서류가<br> 본사에<span> </span>도착해요.</h2>
+  <div class="epBridge" aria-hidden="true"><b></b><b></b></div>
+  <div class="epDevice" aria-hidden="true">
+   <div class="epScreen">
+    <div class="epTop"><b>16:00</b><i></i><svg viewBox="0 0 50 12"><path d="M1 9V7m4 2V5m4 4V3m4 6V1" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><rect x="23" y=".5" width="21" height="10" rx="3" fill="none" stroke="currentColor"/><rect x="25" y="2.5" width="17" height="6" rx="1.5"/><path d="M46 4V7" stroke="currentColor" stroke-width="1.5"/></svg></div>
+    <img src="@paperLogo" class="epMark" alt="">
+    <div class="epSub">위촉 서류 제출</div>
+    <strong class="epName">위촉계약서</strong>
+    <div class="epForms">
+     <div><svg><use href="#epCheck"></use></svg>개인정보 동의서</div>
+     <div><svg><use href="#epCheck"></use></svg>위촉계약서</div>
+     <div><svg><use href="#epCheck"></use></svg>보안 서약서</div>
+    </div>
+    <div class="epInk">전자서명<svg id="epSignature" viewBox="0 0 168 54"><use href="#epSign"></use></svg></div>
+    <strong id="epSubmit">제출하기</strong>
+    <div class="epHome"></div>
+    <img id="epCustom" alt="" hidden>
+   </div>
+  </div>
+  <div class="epMonitor" aria-hidden="true">
+   <div class="epInset">
+    <div class="epNav">
+      <img src="@gaiaLogo" alt="GAIA">
+      <b>인사 관리</b><svg viewBox="0 0 12 18" fill="none"><path d="M2 1l7 8-7 8" stroke="currentColor" stroke-width="2"/></svg><b>위촉 관리</b>
+      <span><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.7"/><path d="M5 21v-1.5a7 6 0 0 1 14 0V21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>본사 인사담당자</span>
+    </div>
+    <div class="epSheet">
+     <div class="epCaption"><b>위촉 서류함</b><span>오늘 접수한 서류 <strong id="epCount">3</strong>건</span></div>
+     <div class="epList">
+      <div class="epLine epHead"><span>설계사</span><span>소속 지점</span><span>제출 시각</span><span>처리 상태</span></div>
+      <div class="epStack">
+       <div class="epLine epPending" id="epLatest"><span>이서윤</span><span>강남지점</span><span>16:00</span><span><b id="epOutcome">접수 완료</b></span></div>
+       <div class="epHistory" id="epHistory">
+        <div class="epLine"><span>김지우</span><span>서초지점</span><span>15:24</span><span><b>검토 중</b></span></div>
+        <div class="epLine"><span>최현우</span><span>마포지점</span><span>14:36</span><span><b class="epDone">승인 완료</b></span></div>
+        <div class="epLine"><span>정하린</span><span>송파지점</span><span>13:56</span><span><b class="epDone">승인 완료</b></span></div>
+       </div>
+      </div>
+     </div>
+     <div class="epNotify" id="epNotify"><i><svg><use href="#epCheck"></use></svg></i><span id="epEvent">서명한 문서를 기다리고 있어요.</span></div>
+    </div>
+   </div>
+  </div>
+  <div class="epTransit" id="epTransit" aria-hidden="true">
+   <div class="epPage">
+    <i></i><i></i><i></i>
+    <svg viewBox="0 0 168 54"><use href="#epSign"></use></svg>
+   </div>
+  </div>
+  <p class="epFooter"><span>서류 접수와 승인 과정 예시</span><button id="epReplay" type="button" aria-label="위촉 서류 전송 과정 다시 보기"><svg><use href="#repeat"></use></svg>다시 보기</button></p>
+ </div>
+</section>
