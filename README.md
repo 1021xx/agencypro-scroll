@@ -4,6 +4,10 @@
 
 ## 시안 보기
 
+[메인 시안 열기](https://agencypro-scroll.vercel.app/) · [GAIA부터 보기](https://agencypro-scroll.vercel.app/GAIA.html) · [Vercel 프로젝트 관리](https://vercel.com/1021xxs-projects/agencypro-scroll)
+
+이 시안은 공식 홈페이지와 별도로 배포했습니다. GitHub 저장소는 비공개입니다. Vercel 시안은 링크를 아는 사람이 로그인 없이 볼 수 있습니다. 검색 제외 헤더는 접근을 제한하지 않습니다.
+
 프로젝트를 내려받아 `index.html`을 열면 아침 사무실부터 시작합니다. `GAIA.html`을 열면 붉은 024번 계약서 장면에서 바로 시작합니다. 두 파일 모두 글꼴과 이미지가 포함되어 있어 개별 파일로도 실행할 수 있습니다.
 
 ## 장면별 검토 포인트
@@ -52,6 +56,10 @@ Node.js가 설치된 환경에서 프로젝트 루트를 기준으로 실행합�
 | `source/interact.js`, `source/media/` | 화면 교체 기능과 원본 에셋 |
 | `vercel.json` | 빌드 명령, 배포 폴더, 검색 제외 헤더 |
 
+## 배포
+
+[1021xx/agencypro-scroll](https://github.com/1021xx/agencypro-scroll)의 `main` 브랜치가 Vercel의 `1021xxs-projects/agencypro-scroll`에 연결돼 있습니다. 변경 사항을 `main`에 푸시하면 Vercel이 다시 빌드합니다. 웹에는 `dist/`의 메인 시안과 GAIA 바로보기만 배포합니다.
+
 ## 작업 기록
 
 ### 2026-12-15 · 초안
@@ -60,3 +68,4 @@ Node.js가 설치된 환경에서 프로젝트 루트를 기준으로 실행합�
 - 전자서명 완료 후 저녁 사무실과 로고까지는 스크롤로 전환 속도를 조절할 수 있게 했습니다.
 - 저녁 모니터에 엔딩과 같은 별빛을 적용하고 로고 아래의 빛줄기를 가렸습니다. 별빛의 밝기 중심을 로고 중앙에 맞췄습니다.
 - PC와 모바일 크기의 브라우저에서 장면 이동, 역방향 스크롤, 엔딩과 다시 보기를 점검했습니다.
+- 최초 배포 커밋은 `fe2cab3`입니다. 두 주소 모두 HTTP 200을 반환했고, 내려받은 HTML의 SHA-256 해시가 각 로컬 파일과 일치했습니다. 소스와 README의 직접 요청은 HTTP 404를 반환했습니다.
